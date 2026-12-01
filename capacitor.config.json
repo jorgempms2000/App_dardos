@@ -1,0 +1,6 @@
+{
+  "appId": "com.jorgemp.diana",
+  "appName": "Diana",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
